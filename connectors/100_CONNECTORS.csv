@@ -1,0 +1,101 @@
+Name,Location,Uses,ApplicableCartridges
+NCUA Call Reports,https://www.ncua.gov,Financials|Capital|Liquidity|PeerAnalysis,Institution;CFO;Investment
+NCUA Locator,https://mapping.ncua.gov,MasterList|Branches|Executives,Institution;Terminal
+FFIEC,https://ffiec.gov,ExamGuidance|IT,Risk;CIO
+SEC EDGAR,https://www.sec.gov/edgar,FormD|Filings,Startup;Investment
+Federal Register,https://www.federalregister.gov,Rulemaking,Compliance
+State CU Regulator 1,Public,Discovery|Entities|Relationships,Market;Publication
+State CU Regulator 2,Public,Discovery|Entities|Relationships,Market;Publication
+State CU Regulator 3,Public,Discovery|Entities|Relationships,Market;Publication
+State CU Regulator 4,Public,Discovery|Entities|Relationships,Market;Publication
+State CU Regulator 5,Public,Discovery|Entities|Relationships,Market;Publication
+State CU Regulator 6,Public,Discovery|Entities|Relationships,Market;Publication
+CU Website 1,Public,Discovery|Entities|Relationships,Market;Publication
+CU Website 2,Public,Discovery|Entities|Relationships,Market;Publication
+CU Website 3,Public,Discovery|Entities|Relationships,Market;Publication
+CU Website 4,Public,Discovery|Entities|Relationships,Market;Publication
+CU Website 5,Public,Discovery|Entities|Relationships,Market;Publication
+CU Website 6,Public,Discovery|Entities|Relationships,Market;Publication
+CU RSS 1,Public,Discovery|Entities|Relationships,Market;Publication
+CU RSS 2,Public,Discovery|Entities|Relationships,Market;Publication
+CU RSS 3,Public,Discovery|Entities|Relationships,Market;Publication
+CU RSS 4,Public,Discovery|Entities|Relationships,Market;Publication
+CU RSS 5,Public,Discovery|Entities|Relationships,Market;Publication
+CU RSS 6,Public,Discovery|Entities|Relationships,Market;Publication
+Press Room 1,Public,Discovery|Entities|Relationships,Market;Publication
+Press Room 2,Public,Discovery|Entities|Relationships,Market;Publication
+Press Room 3,Public,Discovery|Entities|Relationships,Market;Publication
+Press Room 4,Public,Discovery|Entities|Relationships,Market;Publication
+Press Room 5,Public,Discovery|Entities|Relationships,Market;Publication
+Press Room 6,Public,Discovery|Entities|Relationships,Market;Publication
+LinkedIn 1,Public,Discovery|Entities|Relationships,Market;Publication
+LinkedIn 2,Public,Discovery|Entities|Relationships,Market;Publication
+LinkedIn 3,Public,Discovery|Entities|Relationships,Market;Publication
+LinkedIn 4,Public,Discovery|Entities|Relationships,Market;Publication
+LinkedIn 5,Public,Discovery|Entities|Relationships,Market;Publication
+LinkedIn 6,Public,Discovery|Entities|Relationships,Market;Publication
+Careers 1,Public,Discovery|Entities|Relationships,Market;Publication
+Careers 2,Public,Discovery|Entities|Relationships,Market;Publication
+Careers 3,Public,Discovery|Entities|Relationships,Market;Publication
+Careers 4,Public,Discovery|Entities|Relationships,Market;Publication
+Careers 5,Public,Discovery|Entities|Relationships,Market;Publication
+Careers 6,Public,Discovery|Entities|Relationships,Market;Publication
+CUSO Registry 1,Public,Discovery|Entities|Relationships,Market;Publication
+CUSO Registry 2,Public,Discovery|Entities|Relationships,Market;Publication
+CUSO Registry 3,Public,Discovery|Entities|Relationships,Market;Publication
+CUSO Registry 4,Public,Discovery|Entities|Relationships,Market;Publication
+CUSO Registry 5,Public,Discovery|Entities|Relationships,Market;Publication
+CUSO Registry 6,Public,Discovery|Entities|Relationships,Market;Publication
+Core Marketplace 1,Public,Discovery|Entities|Relationships,Market;Publication
+Core Marketplace 2,Public,Discovery|Entities|Relationships,Market;Publication
+Core Marketplace 3,Public,Discovery|Entities|Relationships,Market;Publication
+Core Marketplace 4,Public,Discovery|Entities|Relationships,Market;Publication
+Core Marketplace 5,Public,Discovery|Entities|Relationships,Market;Publication
+Core Marketplace 6,Public,Discovery|Entities|Relationships,Market;Publication
+Vendor Docs 1,Public,Discovery|Entities|Relationships,Market;Publication
+Vendor Docs 2,Public,Discovery|Entities|Relationships,Market;Publication
+Vendor Docs 3,Public,Discovery|Entities|Relationships,Market;Publication
+Vendor Docs 4,Public,Discovery|Entities|Relationships,Market;Publication
+Vendor Docs 5,Public,Discovery|Entities|Relationships,Market;Publication
+Vendor Docs 6,Public,Discovery|Entities|Relationships,Market;Publication
+Podcast 1,Public,Discovery|Entities|Relationships,Market;Publication
+Podcast 2,Public,Discovery|Entities|Relationships,Market;Publication
+Podcast 3,Public,Discovery|Entities|Relationships,Market;Publication
+Podcast 4,Public,Discovery|Entities|Relationships,Market;Publication
+Podcast 5,Public,Discovery|Entities|Relationships,Market;Publication
+Podcast 6,Public,Discovery|Entities|Relationships,Market;Publication
+News Publication 1,Public,Discovery|Entities|Relationships,Market;Publication
+News Publication 2,Public,Discovery|Entities|Relationships,Market;Publication
+News Publication 3,Public,Discovery|Entities|Relationships,Market;Publication
+News Publication 4,Public,Discovery|Entities|Relationships,Market;Publication
+News Publication 5,Public,Discovery|Entities|Relationships,Market;Publication
+News Publication 6,Public,Discovery|Entities|Relationships,Market;Publication
+Conference 1,Public,Discovery|Entities|Relationships,Market;Publication
+Conference 2,Public,Discovery|Entities|Relationships,Market;Publication
+Conference 3,Public,Discovery|Entities|Relationships,Market;Publication
+Conference 4,Public,Discovery|Entities|Relationships,Market;Publication
+Conference 5,Public,Discovery|Entities|Relationships,Market;Publication
+Conference 6,Public,Discovery|Entities|Relationships,Market;Publication
+Patent 1,Public,Discovery|Entities|Relationships,Market;Publication
+Patent 2,Public,Discovery|Entities|Relationships,Market;Publication
+Patent 3,Public,Discovery|Entities|Relationships,Market;Publication
+Patent 4,Public,Discovery|Entities|Relationships,Market;Publication
+Patent 5,Public,Discovery|Entities|Relationships,Market;Publication
+Patent 6,Public,Discovery|Entities|Relationships,Market;Publication
+Economic Data 1,Public,Discovery|Entities|Relationships,Market;Publication
+Economic Data 2,Public,Discovery|Entities|Relationships,Market;Publication
+Economic Data 3,Public,Discovery|Entities|Relationships,Market;Publication
+Economic Data 4,Public,Discovery|Entities|Relationships,Market;Publication
+Economic Data 5,Public,Discovery|Entities|Relationships,Market;Publication
+Economic Data 6,Public,Discovery|Entities|Relationships,Market;Publication
+Court Decisions 1,Public,Discovery|Entities|Relationships,Market;Publication
+Court Decisions 2,Public,Discovery|Entities|Relationships,Market;Publication
+Court Decisions 3,Public,Discovery|Entities|Relationships,Market;Publication
+Court Decisions 4,Public,Discovery|Entities|Relationships,Market;Publication
+Court Decisions 5,Public,Discovery|Entities|Relationships,Market;Publication
+Court Decisions 6,Public,Discovery|Entities|Relationships,Market;Publication
+Trade Association 1,Public,Discovery|Entities|Relationships,Market;Publication
+Trade Association 2,Public,Discovery|Entities|Relationships,Market;Publication
+Trade Association 3,Public,Discovery|Entities|Relationships,Market;Publication
+Trade Association 4,Public,Discovery|Entities|Relationships,Market;Publication
+Trade Association 5,Public,Discovery|Entities|Relationships,Market;Publication
